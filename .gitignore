@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+coverage/
+.npm-cache/
+otklik-render.zip
+old_text.txt
+requirements_text.txt
+*.docx
+docs/coursework_work/
+docs/registration-preview.jpg
